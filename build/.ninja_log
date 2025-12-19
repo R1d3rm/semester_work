@@ -1,5 +1,5 @@
 # ninja log v7
-6	2561	7876052278225037	CMakeFiles/image_editor.dir/main.cpp.obj	eb12576a54675ef6
-16	2577	7876052278322199	CMakeFiles/image_editor.dir/Controller.cpp.obj	76748013513fb6b8
-11	2633	7876052278273008	CMakeFiles/image_editor.dir/Model.cpp.obj	9ffe650af7539eb3
-2634	2840	7876052304506784	image_editor.exe	b320bebf55c31cef
+15	2559	7878663718169815	CMakeFiles/image_editor.dir/Controller.cpp.obj	76748013513fb6b8
+6	2673	7878663718084632	CMakeFiles/image_editor.dir/main.cpp.obj	eb12576a54675ef6
+10	2689	7878663718129707	CMakeFiles/image_editor.dir/Model.cpp.obj	9ffe650af7539eb3
+2689	2862	7878663744919439	image_editor.exe	b320bebf55c31cef
